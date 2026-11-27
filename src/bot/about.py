@@ -1,3 +1,4 @@
+import os
 import aiogram
 from aiogram import F
 from .core.logs import logger
@@ -21,7 +22,7 @@ async def handle_message(message: aiogram.types.Message):
   - Просмотр фото в лидербордах
   - Расширенное поле для текстового ответа в дз
 
-Сюда мне можно закинуть респект (), написать про баги или идеи для функционала: <a href='t.me/{SUPPORT_USERNAME}'>Кликабельно</a>
+Сюда мне можно закинуть респект ({os.getenv('OWNER_NAME', '')}), написать про баги или идеи для функционала: <a href='t.me/{SUPPORT_USERNAME}'>Кликабельно</a>
 Его исходный код доступен по этой ссылке: https://github.com/Igor-Pupk0/IT-TOP_bot
 """, 
                     reply_markup=make_return_keyboard(),
