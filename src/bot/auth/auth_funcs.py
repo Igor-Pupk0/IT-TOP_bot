@@ -18,10 +18,12 @@ def check_auth(func):
 
 
         if user_auths.get(message_or_call.from_user.id) is None and user_data is not None:
+            user_obj = API(user_data[0], user_data[1], user_data[2])
+            await user_obj.init_user()
             user_auths[message_or_call.from_user.id] = {
                 "username": user_data[0],
                 "password": user_data[1],
-                "User_obj": API(user_data[0], user_data[1], user_data[2])
+                "User_obj": user_obj
             }
 
 

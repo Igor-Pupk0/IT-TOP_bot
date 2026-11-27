@@ -122,6 +122,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/schedule/operations/get-by-date?date_filter={iso_date}"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -143,6 +145,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/homework/operations/list?page={page}&status={homework_status}&type=0"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
                 
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -154,6 +158,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/count/homework?type=0"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
 
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -172,6 +178,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/settings/user-info"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
                 
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -223,6 +231,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/progress/operations/student-visits"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -236,6 +246,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/feedback/students/evaluate-lesson-list"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -271,6 +283,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/reviews/index/list"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -284,6 +298,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/market/customer/product/list?page=1&type=0"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -321,6 +337,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/dashboard/progress/leader-group"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -334,6 +352,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/dashboard/progress/leader-stream"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -347,6 +367,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/dashboard/progress/activity"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
@@ -360,6 +382,8 @@ class API:
         url = f"https://{API_HOST}/api/v2/dashboard/info/future-exams"
         
         response = await self.__send_get_request(url)
+        if not hasattr(response, "text"):
+            return False
         
         json_responce_obj = json.loads(response.text)
         if json_responce_obj == None or json_responce_obj == []:
