@@ -8,4 +8,4 @@ sqlalchemy
 asyncpg
 apscheduler
 uvicorn
-python-multipart
+python-multipartgreenlet
